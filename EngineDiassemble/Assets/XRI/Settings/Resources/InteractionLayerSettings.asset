@@ -14,34 +14,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_LayerNames:
   - Default
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Belt
+  - Camshaft
+  - CamShaftSprocket
+  - CrankHolder
+  - CrankShaftSprocket
+  - CylinderHeadCoverLeft
+  - CrankHolderBolts
+  - cylinderHeadCoverRight
+  - CylinderHeadLeft
+  - CylinderHeadRight
+  - CylinderHeadSpringLeft
+  - CylinderHeadSpringRight
+  - CrankSahft
+  - Gear
+  - ThrottleBody
+  - RockerArmStickRight
+  - RockerArmStickLeft
+  - IntakeManifoldLeft
+  - IntakeManifoldRight
+  - Piston1
+  - Piston2
+  - Piston3
+  - Piston4
+  - Piston5
+  - Piston6
+  - Piston7
+  - Piston8
+  - EngineBlockCylinder
+  - EngineBlockTop
+  - EngineBlocks
   - Teleport
